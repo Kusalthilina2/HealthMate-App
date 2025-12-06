@@ -1,16 +1,13 @@
-# healthmate
+# HealthMate
 
-A new Flutter project.
+HealthMate is a Flutter-based mobile application designed to help users track their daily health activities. The app focuses on key aspects of personal health, including steps taken, calories burned, and water intake, all stored locally using SQLite.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Dashboard:** Provides a summary of today’s steps, calories, and water intake.
+- **Add Record:** Allows users to log their daily health data with proper validation.
+- **Records List:** Displays all previous health entries with options to edit or delete records.
+- **Local Storage:** Uses SQLite to save user and health data securely on the device.
+- **User Authentication:** Simple login and registration system to secure personal data.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
